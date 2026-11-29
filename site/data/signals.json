@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-11-28T15:40:46.825Z",
+ "generated_at": "2026-11-29T15:41:45.892Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
   "youtube:pm1Rh5YBCoA",
   "youtube:KI-Lra4rZLg",
-  "tiktok:7712475845293559048"
+  "tiktok:7712475845293559048",
+  "youtube:7Scyg46Bkh8"
  ],
  "formats": {
   "shapes": [
@@ -14,7 +15,7 @@
     "count": 1
    }
   ],
-  "of": 3
+  "of": 4
  },
  "source_report": [
   {
@@ -57,13 +58,13 @@
    "source": "youtube/olgasabitova",
    "ok": true,
    "scanned": 30,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "source": "youtube/kokorevinvest",
    "ok": true,
    "scanned": 30,
-   "fresh": 2
+   "fresh": 1
   },
   {
    "source": "youtube/tihiedengi.channel",
@@ -75,7 +76,7 @@
    "source": "youtube/NataliCash",
    "ok": true,
    "scanned": 30,
-   "fresh": 2
+   "fresh": 3
   },
   {
    "source": "youtube/Finley_Rus",
@@ -99,8 +100,8 @@
    "person": "t_j_youtube",
    "url": "https://www.youtube.com/watch?v=pm1Rh5YBCoA",
    "title": "Почему зумеры больше не верят в будущее? Феномен миллениальского оптимизма",
-   "posted_at": "2026-11-23T15:39:24.573Z",
-   "popularity": 136000,
+   "posted_at": "2026-11-23T15:40:32.214Z",
+   "popularity": 139000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -122,8 +123,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=KI-Lra4rZLg",
    "title": "Декабрь будет ТЯЖЕЛЫМ для рубля? Прогнозы по курсам доллара, евро и юаня 2026",
-   "posted_at": "2026-11-24T15:39:45.414Z",
-   "popularity": 74000,
+   "posted_at": "2026-11-24T15:40:50.969Z",
+   "popularity": 76000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -146,7 +147,7 @@
    "url": "https://www.tiktok.com/@kokorevinvest/video/7712475845293559048",
    "title": "Забытый способ выйти из гонки за деньгами БЫСТРЕЕ  ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Мечта многих людей в том, чт",
    "posted_at": "2026-11-26T13:45:15.000Z",
-   "popularity": 1957,
+   "popularity": 2523,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 10500
@@ -163,6 +164,29 @@
    "picked": true
   },
   {
+   "id": "youtube:7Scyg46Bkh8",
+   "platform": "youtube",
+   "source": "@NataliCash",
+   "person": "natalicash",
+   "url": "https://www.youtube.com/watch?v=7Scyg46Bkh8",
+   "title": "#237 последнее распределение ноября 37500р / откорректировала %",
+   "posted_at": "2026-11-29T06:41:17.076Z",
+   "popularity": 461,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-563c97fd0b14.jpg",
+   "first_seen": "2026-11-29T15:41:45.892Z",
+   "picked": true
+  },
+  {
    "id": "tiktok:7711774487833857288",
    "platform": "tiktok",
    "source": "@kokorevinvest",
@@ -170,7 +194,7 @@
    "url": "https://www.tiktok.com/@kokorevinvest/video/7711774487833857288",
    "title": "Читаем НОВОСТИ 2019 года: какие тогда были цены? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Открываю новости 2019 года и с",
    "posted_at": "2026-11-24T16:23:37.000Z",
-   "popularity": 439,
+   "popularity": 485,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": 10500
@@ -193,8 +217,8 @@
    "person": "rationalanswer",
    "url": "https://www.youtube.com/watch?v=8edqm1817lY",
    "title": "IPO Anthropic / «AI-пузырю» плохо / ИИ решил Римана",
-   "posted_at": "2026-11-23T15:39:30.425Z",
-   "popularity": 19000,
+   "posted_at": "2026-11-23T15:40:37.853Z",
+   "popularity": 20000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -216,8 +240,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=HX5JNolXsmY",
    "title": "Ваш бизнес может зарабатывать больше. Разбираем все способы управления ликвидностью",
-   "posted_at": "2026-11-28T05:39:38.202Z",
-   "popularity": 4000,
+   "posted_at": "2026-11-28T15:40:43.813Z",
+   "popularity": 7000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -239,8 +263,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=8T1P5YgTgSs",
    "title": "80 дефолтов: что происходит на российском рынке долга?",
-   "posted_at": "2026-11-27T16:39:39.899Z",
-   "popularity": 18000,
+   "posted_at": "2026-11-28T15:40:45.615Z",
+   "popularity": 22000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -262,8 +286,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=z7D7ILYO9AM",
    "title": "Что будет с рублём, золотом и нефтью? Олег Богданов о рынках и ФРС",
-   "posted_at": "2026-11-26T15:39:41.671Z",
-   "popularity": 25000,
+   "posted_at": "2026-11-26T15:40:47.355Z",
+   "popularity": 26000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -285,8 +309,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=pTGRq7OQFpY",
    "title": "НОВЫЕ НАЛОГИ НА ПАССИВНЫЙ ДОХОД: НДФЛ на вклады, продажу имущества, дивиденды",
-   "posted_at": "2026-11-25T15:39:43.520Z",
-   "popularity": 45000,
+   "posted_at": "2026-11-25T15:40:49.129Z",
+   "popularity": 46000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -308,8 +332,8 @@
    "person": "ольга сабитова",
    "url": "https://www.youtube.com/watch?v=xqnjEzgbw1k",
    "title": "С чего начать, если у вас НЕТ накоплений? / Пошаговый план на 2, 5 и 10 лет под ЛЮБУЮ зарплату",
-   "posted_at": "2026-11-26T15:39:53.264Z",
-   "popularity": 7900,
+   "posted_at": "2026-11-26T15:40:56.689Z",
+   "popularity": 8700,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -331,7 +355,7 @@
    "person": "ольга сабитова",
    "url": "https://www.youtube.com/watch?v=3rLSAN4PrS0",
    "title": "С ЭТОЙ суммой ты наконец сможешь УВОЛИТЬСЯ! / Сколько денег нужно для ПАССИВНОГО дохода?",
-   "posted_at": "2026-11-24T15:39:55.081Z",
+   "posted_at": "2026-11-24T15:40:58.513Z",
    "popularity": 20000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -348,37 +372,14 @@
    "picked": false
   },
   {
-   "id": "youtube:BYDW4fOo4P0",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=BYDW4fOo4P0",
-   "title": "Даже Илон Маск инвестирует по ЭТОЙ схеме! / Формула ИДЕАЛЬНОГО портфеля для НОВИЧКОВ",
-   "posted_at": "2026-11-21T15:39:56.831Z",
-   "popularity": 24000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-73654474edd3.jpg",
-   "first_seen": "2026-11-22T14:46:19.832Z",
-   "picked": false
-  },
-  {
    "id": "youtube:fHOygRyo26s",
    "platform": "youtube",
    "source": "@kokorevinvest",
    "person": "дмитрий кокорев",
    "url": "https://www.youtube.com/watch?v=fHOygRyo26s",
    "title": "После нового года будет поздно! Что подорожает в 2027, и что с этим делать?",
-   "posted_at": "2026-11-24T15:40:04.429Z",
-   "popularity": 177000,
+   "posted_at": "2026-11-24T15:41:06.051Z",
+   "popularity": 195000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -394,37 +395,14 @@
    "picked": false
   },
   {
-   "id": "youtube:NXOWE1xjC2E",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=NXOWE1xjC2E",
-   "title": "Бухгалтер с 5 кредитами и долгом в 1 млн! Что делать, если не получается копить?",
-   "posted_at": "2026-11-21T15:40:06.241Z",
-   "popularity": 69000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-eeeedf5b70f9.jpg",
-   "first_seen": "2026-11-21T14:46:47.418Z",
-   "picked": false
-  },
-  {
    "id": "youtube:MKRSaLppDlg",
    "platform": "youtube",
    "source": "@NataliCash",
    "person": "natalicash",
    "url": "https://www.youtube.com/watch?v=MKRSaLppDlg",
    "title": "#236 как посчитать проценты по категориям и перевести систему конвертов на распределения по процента",
-   "posted_at": "2026-11-24T15:40:15.679Z",
-   "popularity": 875,
+   "posted_at": "2026-11-24T15:41:18.729Z",
+   "popularity": 901,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -446,7 +424,7 @@
    "person": "natalicash",
    "url": "https://www.youtube.com/watch?v=hi6B1_ZTYIY",
    "title": "#235 третье распределение ноября 39800р / начинаю формировать накопления",
-   "posted_at": "2026-11-22T15:40:17.584Z",
+   "posted_at": "2026-11-22T15:41:20.531Z",
    "popularity": 1300,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -469,8 +447,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=FZPBZMjGJmc",
    "title": "Опять налоги! | Деньги 24",
-   "posted_at": "2026-11-27T15:40:27.283Z",
-   "popularity": 5300,
+   "posted_at": "2026-11-27T15:41:30.124Z",
+   "popularity": 7000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -492,8 +470,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=unzVz1i2118",
    "title": "Порядок расчета НДФЛ изменится в 2027 году | Деньги 24",
-   "posted_at": "2026-11-27T15:40:29.104Z",
-   "popularity": 1500,
+   "posted_at": "2026-11-27T15:41:31.912Z",
+   "popularity": 1700,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -515,8 +493,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=A3k4lUvENCk",
    "title": "Как не переплатить за лопату, когда уже всё замело? | Деньги 24",
-   "posted_at": "2026-11-26T15:40:30.899Z",
-   "popularity": 532,
+   "posted_at": "2026-11-26T15:41:33.805Z",
+   "popularity": 560,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -538,8 +516,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=Wjq9c_YFqpk",
    "title": "Центробанк хочет изменить тарифы ОСАГО | Деньги 24",
-   "posted_at": "2026-11-26T15:40:32.617Z",
-   "popularity": 2500,
+   "posted_at": "2026-11-26T15:41:35.547Z",
+   "popularity": 2600,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -561,8 +539,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=daYfsaowb4Q",
    "title": "Льготные ипотеки стали выдавать меньше: снизятся ли цены на квартиры? | Деньги 24",
-   "posted_at": "2026-11-25T15:40:34.363Z",
-   "popularity": 779,
+   "posted_at": "2026-11-25T15:41:37.311Z",
+   "popularity": 798,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -584,7 +562,7 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=JxGWCZWmLnY",
    "title": "Почему ЦБ спокоен о повышении оборота наличных в стране? | Деньги 24",
-   "posted_at": "2026-11-24T15:40:36.064Z",
+   "posted_at": "2026-11-24T15:41:39.046Z",
    "popularity": 2900,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -607,7 +585,7 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=juWHpBZ5ZjA",
    "title": "Сколько в Москве стоит метр у застройщика и на вторичном рынке? | Деньги 24",
-   "posted_at": "2026-11-23T15:40:38.151Z",
+   "posted_at": "2026-11-23T15:41:40.856Z",
    "popularity": 1300,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -630,7 +608,7 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=4aML38ivhbk",
    "title": "Что мешает российским акциям расти и при чем здесь наш вклад? | Деньги 24",
-   "posted_at": "2026-11-23T15:40:39.877Z",
+   "posted_at": "2026-11-23T15:41:42.570Z",
    "popularity": 1000,
    "popularity_unit": "просмотры",
    "metrics": {
