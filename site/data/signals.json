@@ -1,12 +1,9 @@
 {
- "generated_at": "2026-11-30T19:28:52.456Z",
+ "generated_at": "2026-12-02T02:56:44.049Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
-  "youtube:pm1Rh5YBCoA",
-  "youtube:KI-Lra4rZLg",
-  "tiktok:7712475845293559048",
-  "youtube:FTPYUBTt8Jg"
+  "tiktok:7712475845293559048"
  ],
  "formats": {
   "shapes": [
@@ -15,7 +12,7 @@
     "count": 1
    }
   ],
-  "of": 4
+  "of": 1
  },
  "source_report": [
   {
@@ -34,65 +31,104 @@
    "source": "tiktok/kokorevinvest",
    "ok": true,
    "scanned": 9,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "source": "youtube/T_J_youtube",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/RationalAnswer",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/InvestFutureRu",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 6
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/olgasabitova",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/kokorevinvest",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/tihiedengi.channel",
-   "ok": true,
-   "scanned": 22,
-   "fresh": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/NataliCash",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/Finley_Rus",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/Dengi24",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 9
+   "ok": false,
+   "error": "fetch failed"
   }
  ],
  "summary": "",
  "signals": [
+  {
+   "id": "tiktok:7712475845293559048",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7712475845293559048",
+   "title": "Забытый способ выйти из гонки за деньгами БЫСТРЕЕ  ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Мечта многих людей в том, чт",
+   "posted_at": "2026-11-26T13:45:15.000Z",
+   "popularity": 3033,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10500
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-e9df5e8b8584.jpg",
+   "first_seen": "2026-11-26T17:03:27.930Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7714045160459537671",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7714045160459537671",
+   "title": "Сколько банк зарабатывает на ваших кредитках? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. #дмитрийкокорев #деньги #финансы ",
+   "posted_at": "2026-11-30T19:14:59.000Z",
+   "popularity": 713,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10500
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-71a40713f584.jpg",
+   "first_seen": "2026-11-30T19:28:52.456Z",
+   "picked": false
+  },
   {
    "id": "youtube:pm1Rh5YBCoA",
    "platform": "youtube",
@@ -140,30 +176,6 @@
    "picked": true
   },
   {
-   "id": "tiktok:7712475845293559048",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7712475845293559048",
-   "title": "Забытый способ выйти из гонки за деньгами БЫСТРЕЕ  ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Мечта многих людей в том, чт",
-   "posted_at": "2026-11-26T13:45:15.000Z",
-   "popularity": 2915,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-e9df5e8b8584.jpg",
-   "first_seen": "2026-11-26T17:03:27.930Z",
-   "picked": true
-  },
-  {
    "id": "youtube:FTPYUBTt8Jg",
    "platform": "youtube",
    "source": "@Dengi24",
@@ -185,54 +197,6 @@
    "media": "data/media/youtube-b23474adc1e0.jpg",
    "first_seen": "2026-11-30T19:28:52.456Z",
    "picked": true
-  },
-  {
-   "id": "tiktok:7714045160459537671",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7714045160459537671",
-   "title": "Сколько банк зарабатывает на ваших кредитках? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. #дмитрийкокорев #деньги #финансы ",
-   "posted_at": "2026-11-30T19:14:59.000Z",
-   "popularity": 58,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-71a40713f584.jpg",
-   "first_seen": "2026-11-30T19:28:52.456Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7711774487833857288",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7711774487833857288",
-   "title": "Читаем НОВОСТИ 2019 года: какие тогда были цены? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Открываю новости 2019 года и с",
-   "posted_at": "2026-11-24T16:23:37.000Z",
-   "popularity": 519,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-1f8d487cf007.jpg",
-   "first_seen": "2026-11-24T17:55:55.613Z",
-   "picked": false
   },
   {
    "id": "youtube:NZ4L5SppiFM",
@@ -419,52 +383,6 @@
    "picked": false
   },
   {
-   "id": "youtube:3rLSAN4PrS0",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=3rLSAN4PrS0",
-   "title": "С ЭТОЙ суммой ты наконец сможешь УВОЛИТЬСЯ! / Сколько денег нужно для ПАССИВНОГО дохода?",
-   "posted_at": "2026-11-24T19:28:01.716Z",
-   "popularity": 21000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0a3e31306b54.jpg",
-   "first_seen": "2026-11-24T17:55:55.613Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:fHOygRyo26s",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=fHOygRyo26s",
-   "title": "После нового года будет поздно! Что подорожает в 2027, и что с этим делать?",
-   "posted_at": "2026-11-24T19:28:07.939Z",
-   "popularity": 230000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-42bc58e4348b.jpg",
-   "first_seen": "2026-11-24T17:55:55.613Z",
-   "picked": false
-  },
-  {
    "id": "youtube:7Scyg46Bkh8",
    "platform": "youtube",
    "source": "@NataliCash",
@@ -486,29 +404,6 @@
    "media": "data/media/youtube-563c97fd0b14.jpg",
    "first_seen": "2026-11-29T15:41:45.892Z",
    "picked": true
-  },
-  {
-   "id": "youtube:MKRSaLppDlg",
-   "platform": "youtube",
-   "source": "@NataliCash",
-   "person": "natalicash",
-   "url": "https://www.youtube.com/watch?v=MKRSaLppDlg",
-   "title": "#236 как посчитать проценты по категориям и перевести систему конвертов на распределения по процента",
-   "posted_at": "2026-11-24T19:28:20.129Z",
-   "popularity": 908,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0f2c3b05cb74.jpg",
-   "first_seen": "2026-11-24T17:55:55.613Z",
-   "picked": false
   },
   {
    "id": "youtube:8AUyeemiTR8",
@@ -670,52 +565,6 @@
    "media": "data/media/youtube-6cb32c40afc5.jpg",
    "first_seen": "2026-11-24T17:55:55.613Z",
    "picked": true
-  },
-  {
-   "id": "youtube:juWHpBZ5ZjA",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=juWHpBZ5ZjA",
-   "title": "Сколько в Москве стоит метр у застройщика и на вторичном рынке? | Деньги 24",
-   "posted_at": "2026-11-23T19:28:47.232Z",
-   "popularity": 1300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-29b6ffcf96d7.jpg",
-   "first_seen": "2026-11-23T18:25:46.897Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:4aML38ivhbk",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=4aML38ivhbk",
-   "title": "Что мешает российским акциям расти и при чем здесь наш вклад? | Деньги 24",
-   "posted_at": "2026-11-23T19:28:49.089Z",
-   "popularity": 1000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0668bde097ba.jpg",
-   "first_seen": "2026-11-23T18:25:46.897Z",
-   "picked": false
   },
   {
    "id": "youtube:hi6B1_ZTYIY",
