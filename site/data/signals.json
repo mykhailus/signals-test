@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T18:44:20.696Z",
+ "generated_at": "2026-12-09T21:22:53.325Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
-  "youtube:xFR_VdkmlZI",
+  "youtube:YH05nmcfQIA",
   "youtube:wnFb54IgIwU",
-  "tiktok:7714716757507738900",
-  "youtube:k0MAS0FMpbU"
+  "tiktok:7715129593572756754",
+  "youtube:6L0MV1TEvgY"
  ],
  "formats": {
   "shapes": [
@@ -34,7 +34,7 @@
    "source": "tiktok/kokorevinvest",
    "ok": true,
    "scanned": 9,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "source": "youtube/T_J_youtube",
@@ -58,7 +58,7 @@
    "source": "youtube/olgasabitova",
    "ok": true,
    "scanned": 30,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "source": "youtube/kokorevinvest",
@@ -94,14 +94,200 @@
  "summary": "",
  "signals": [
   {
+   "id": "youtube:YH05nmcfQIA",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=YH05nmcfQIA",
+   "title": "Россияне ПРОДАЮТ доллары и евро: что происходит? Курс доллара, евро, юаня в декабре 2026",
+   "posted_at": "2026-12-08T21:18:39.446Z",
+   "popularity": 157000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-9dd131081443.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:wnFb54IgIwU",
+   "platform": "youtube",
+   "source": "@T_J_youtube",
+   "person": "t_j_youtube",
+   "url": "https://www.youtube.com/watch?v=wnFb54IgIwU",
+   "title": "Не покупай ничего, пока не посмотришь это видео",
+   "posted_at": "2026-12-07T21:17:51.877Z",
+   "popularity": 136000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4f1004e07a8f.jpg",
+   "first_seen": "2026-12-07T19:53:06.321Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7715129593572756754",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7715129593572756754",
+   "title": "Стоит ли давать детям карманные деньги? ⚡️Второй выпуск подкаста «Деньги на стол» с полным разбором финансов Елены уже на моём канале в Youtube и Rutube! ⚡️Больше об инвестициях у меня в Телеграм, ссы",
+   "posted_at": "2026-12-03T17:23:09.000Z",
+   "popularity": 694,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10500
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-706d6ba1709f.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:6L0MV1TEvgY",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=6L0MV1TEvgY",
+   "title": "Натуральное возмещение могут ввести при страховании жилья в РФ | Деньги 24",
+   "posted_at": "2026-12-09T17:21:31.518Z",
+   "popularity": 150,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-9cebb90b21cf.jpg",
+   "first_seen": "2026-12-09T21:22:53.325Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7716628660618284309",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7716628660618284309",
+   "title": "Чем заменить шопоголизм? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Желание потратить деньги и порадовать себя покупкой зн",
+   "posted_at": "2026-12-07T18:20:17.000Z",
+   "popularity": 665,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10500
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-7dc4120d521e.jpg",
+   "first_seen": "2026-12-07T19:53:06.321Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:y2X3k89Sqoc",
+   "platform": "youtube",
+   "source": "@RationalAnswer",
+   "person": "rationalanswer",
+   "url": "https://www.youtube.com/watch?v=y2X3k89Sqoc",
+   "title": "ИИ могнул криптографов / Биткоин истекает кровью / Допрос Дженсена Хуанга",
+   "posted_at": "2026-12-07T21:18:05.567Z",
+   "popularity": 50000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-98506d2c94d5.jpg",
+   "first_seen": "2026-12-07T19:53:06.321Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:Vf0i5XTkELA",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=Vf0i5XTkELA",
+   "title": "Банк заблокирует карту из-за нового номера телефона? Правила ЦБ в 2027 году",
+   "posted_at": "2026-12-09T04:18:19.503Z",
+   "popularity": 21000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-32654e97feed.jpg",
+   "first_seen": "2026-12-09T21:22:53.325Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:ypWJTOngCBE",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=ypWJTOngCBE",
+   "title": "ТОП вкладов в декабре. Успей зафиксировать до 22% до Нового года.",
+   "posted_at": "2026-12-08T21:18:29.326Z",
+   "popularity": 23000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-6b4dcfd8896a.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": false
+  },
+  {
    "id": "youtube:xFR_VdkmlZI",
    "platform": "youtube",
    "source": "@InvestFutureRu",
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=xFR_VdkmlZI",
    "title": "Кэш или золото? Степан Демура о долгах, нефти и риске кризиса",
-   "posted_at": "2026-12-06T18:43:08.622Z",
-   "popularity": 127000,
+   "posted_at": "2026-12-06T21:18:49.389Z",
+   "popularity": 140000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -117,14 +303,14 @@
    "picked": true
   },
   {
-   "id": "youtube:wnFb54IgIwU",
+   "id": "youtube:rpX-khBfc94",
    "platform": "youtube",
-   "source": "@T_J_youtube",
-   "person": "t_j_youtube",
-   "url": "https://www.youtube.com/watch?v=wnFb54IgIwU",
-   "title": "Не покупай ничего, пока не посмотришь это видео",
-   "posted_at": "2026-12-07T18:42:51.305Z",
-   "popularity": 115000,
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=rpX-khBfc94",
+   "title": "Индекс Мосбиржи в 2027 году: 2000 или 3500 пунктов? Три сценария для российских акций",
+   "posted_at": "2026-12-05T21:18:59.084Z",
+   "popularity": 18000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -135,9 +321,423 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-4f1004e07a8f.jpg",
-   "first_seen": "2026-12-07T19:53:06.321Z",
+   "media": "data/media/youtube-8e6b8d8e5086.jpg",
+   "first_seen": "2026-12-05T15:46:11.083Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:az4c6gIiEiU",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=az4c6gIiEiU",
+   "title": "Минфин меняет правила? Биткоин рухнул? ОФЗ, рубль, инфляция",
+   "posted_at": "2026-12-04T21:19:08.829Z",
+   "popularity": 32000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-9b10b8bdb390.jpg",
+   "first_seen": "2026-12-05T15:46:11.083Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:hKvqDBhTlDM",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=hKvqDBhTlDM",
+   "title": "Как теперь инвестировать в криптовалюту в России? Разбираемся с ВТБ",
+   "posted_at": "2026-12-04T21:19:18.779Z",
+   "popularity": 11000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-cfa4cab34eac.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:j_3BVPbkFwM",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=j_3BVPbkFwM",
+   "title": "2027 ИЗМЕНИТ ВСЁ! Шок сценарий от Saxo Bank. Что будет с Berkshire Hathaway?",
+   "posted_at": "2026-12-02T21:19:28.816Z",
+   "popularity": 31000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-49922e5e5b82.jpg",
+   "first_seen": "2026-12-03T07:45:22.483Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:k0MAS0FMpbU",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=k0MAS0FMpbU",
+   "title": "Срочно ОТКАЖИСЬ от ЭТИХ трат! / Как сохранить деньги в 2027 году?",
+   "posted_at": "2026-12-08T21:19:52.512Z",
+   "popularity": 64000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4c05e6427952.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
    "picked": true
+  },
+  {
+   "id": "youtube:fdKjo43ZbY0",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=fdKjo43ZbY0",
+   "title": "Как превратить 11 тысяч в МИЛЛИОН рублей?! / Секрет БЫСТРЫХ накоплений",
+   "posted_at": "2026-12-03T21:20:02.288Z",
+   "popularity": 23000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-abeaaf9f8749.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:vdmZMaDi8FE",
+   "platform": "youtube",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.youtube.com/watch?v=vdmZMaDi8FE",
+   "title": "1 января 2027 вы ахнете! Вы вообще видели НОВЫЕ ЗАКОНЫ?",
+   "posted_at": "2026-12-08T21:20:26.149Z",
+   "popularity": 816000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5f46aad9ff0f.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:AMldL-m6I_M",
+   "platform": "youtube",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.youtube.com/watch?v=AMldL-m6I_M",
+   "title": "Почему скидка 30% на квартиры это ловушка? Математически рассчитал реальную доходность недвижимости",
+   "posted_at": "2026-12-05T21:20:36.084Z",
+   "popularity": 54000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-76f740cc46f7.jpg",
+   "first_seen": "2026-12-05T15:46:11.083Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:9efTLG2PalM",
+   "platform": "youtube",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.youtube.com/watch?v=9efTLG2PalM",
+   "title": "Как зумеры обращаются с деньгами? Сырки, К&Б, штрафы и 100к растворилась",
+   "posted_at": "2026-12-02T21:20:46.105Z",
+   "popularity": 48000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-97056ae1fb55.jpg",
+   "first_seen": "2026-12-03T07:45:22.483Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:556e7d5nj2c",
+   "platform": "youtube",
+   "source": "@NataliCash",
+   "person": "natalicash",
+   "url": "https://www.youtube.com/watch?v=556e7d5nj2c",
+   "title": "#239 первое распределение декабря 25000р / траш от мужа",
+   "posted_at": "2026-12-06T21:21:03.996Z",
+   "popularity": 1600,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-cacc82c32c5b.jpg",
+   "first_seen": "2026-12-06T15:47:59.966Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:gZdwfM47HQ0",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=gZdwfM47HQ0",
+   "title": "Как отличить инвестиции от финансовой пирамиды? | Деньги 24",
+   "posted_at": "2026-12-09T19:21:21.798Z",
+   "popularity": 88,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-0cd6a1a4e885.jpg",
+   "first_seen": "2026-12-09T21:22:53.325Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:yA6iXhCzmjY",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=yA6iXhCzmjY",
+   "title": "Почему инвесторов не отпугнуло падение Мосбиржи? | Деньги 24",
+   "posted_at": "2026-12-08T21:21:41.324Z",
+   "popularity": 901,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ed289ef9c129.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:rv06is1RmLw",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=rv06is1RmLw",
+   "title": "Кино, мода или видеоигры — где в Москве быстрее растёт выручка? | Деньги 24",
+   "posted_at": "2026-12-08T21:21:51.093Z",
+   "popularity": 435,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-fb14f379c30a.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:hQPf3HRBzVA",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=hQPf3HRBzVA",
+   "title": "Бюджет в минусе. Зачем Минфин покупает валюту и золото? | Деньги 24",
+   "posted_at": "2026-12-08T21:22:00.806Z",
+   "popularity": 1300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-8a4e596bab22.jpg",
+   "first_seen": "2026-12-08T18:44:20.696Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:1aV4OqslFRM",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=1aV4OqslFRM",
+   "title": "В России разработают правила для ИИ-агентов в торговле | Деньги 24",
+   "posted_at": "2026-12-07T21:22:10.688Z",
+   "popularity": 541,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-48da66a8a580.jpg",
+   "first_seen": "2026-12-07T19:53:06.321Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:fk3UBcl8KnY",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=fk3UBcl8KnY",
+   "title": "Разговоры о важном | Дайджест",
+   "posted_at": "2026-12-04T21:22:20.681Z",
+   "popularity": 8200,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e2bde5b95519.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:mqMDSqzyjpE",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=mqMDSqzyjpE",
+   "title": "Управляющий, блогер или ИИ — кого слушают инвесторы? | Деньги 24",
+   "posted_at": "2026-12-04T21:22:30.605Z",
+   "popularity": 593,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-50ae69704ae9.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:cdLaMJoWMDs",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=cdLaMJoWMDs",
+   "title": "Подписочные сервисы | Финансовая грамотность",
+   "posted_at": "2026-12-03T21:22:40.290Z",
+   "popularity": 1000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5e5003d5f944.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:wd3i-LV7Pns",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=wd3i-LV7Pns",
+   "title": "Банк предлагает полис НСЖ вместо вклада. Что проверить до подписи? | Деньги 24",
+   "posted_at": "2026-12-03T21:22:49.964Z",
+   "popularity": 1500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-c2f680cb76ee.jpg",
+   "first_seen": "2026-12-04T15:00:57.488Z",
+   "picked": false
   },
   {
    "id": "tiktok:7714716757507738900",
@@ -162,583 +762,6 @@
    "media": "data/media/tiktok-a62f97fc06bd.jpg",
    "first_seen": "2026-12-03T07:45:22.483Z",
    "picked": true
-  },
-  {
-   "id": "youtube:k0MAS0FMpbU",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=k0MAS0FMpbU",
-   "title": "Срочно ОТКАЖИСЬ от ЭТИХ трат! / Как сохранить деньги в 2027 году?",
-   "posted_at": "2026-12-08T15:43:25.199Z",
-   "popularity": 4400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4c05e6427952.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7716628660618284309",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7716628660618284309",
-   "title": "Чем заменить шопоголизм? ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Желание потратить деньги и порадовать себя покупкой зн",
-   "posted_at": "2026-12-07T18:20:17.000Z",
-   "popularity": 649,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-7dc4120d521e.jpg",
-   "first_seen": "2026-12-07T19:53:06.321Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7715129593572756754",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7715129593572756754",
-   "title": "Стоит ли давать детям карманные деньги? ⚡️Второй выпуск подкаста «Деньги на стол» с полным разбором финансов Елены уже на моём канале в Youtube и Rutube! ⚡️Больше об инвестициях у меня в Телеграм, ссы",
-   "posted_at": "2026-12-03T17:23:09.000Z",
-   "popularity": 688,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-706d6ba1709f.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:y2X3k89Sqoc",
-   "platform": "youtube",
-   "source": "@RationalAnswer",
-   "person": "rationalanswer",
-   "url": "https://www.youtube.com/watch?v=y2X3k89Sqoc",
-   "title": "ИИ могнул криптографов / Биткоин истекает кровью / Допрос Дженсена Хуанга",
-   "posted_at": "2026-12-07T18:42:59.083Z",
-   "popularity": 45000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-98506d2c94d5.jpg",
-   "first_seen": "2026-12-07T19:53:06.321Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:ypWJTOngCBE",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=ypWJTOngCBE",
-   "title": "ТОП вкладов в декабре. Успей зафиксировать до 22% до Нового года.",
-   "posted_at": "2026-12-08T14:43:04.926Z",
-   "popularity": 4600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-6b4dcfd8896a.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:YH05nmcfQIA",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=YH05nmcfQIA",
-   "title": "Россияне ПРОДАЮТ доллары и евро: что происходит? Курс доллара, евро, юаня в декабре 2026",
-   "posted_at": "2026-12-08T04:43:06.674Z",
-   "popularity": 94000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-9dd131081443.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:rpX-khBfc94",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=rpX-khBfc94",
-   "title": "Индекс Мосбиржи в 2027 году: 2000 или 3500 пунктов? Три сценария для российских акций",
-   "posted_at": "2026-12-05T18:43:10.315Z",
-   "popularity": 17000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-8e6b8d8e5086.jpg",
-   "first_seen": "2026-12-05T15:46:11.083Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:az4c6gIiEiU",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=az4c6gIiEiU",
-   "title": "Минфин меняет правила? Биткоин рухнул? ОФЗ, рубль, инфляция",
-   "posted_at": "2026-12-04T18:43:12.249Z",
-   "popularity": 32000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-9b10b8bdb390.jpg",
-   "first_seen": "2026-12-05T15:46:11.083Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:hKvqDBhTlDM",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=hKvqDBhTlDM",
-   "title": "Как теперь инвестировать в криптовалюту в России? Разбираемся с ВТБ",
-   "posted_at": "2026-12-04T18:43:14.024Z",
-   "popularity": 10000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-cfa4cab34eac.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:j_3BVPbkFwM",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=j_3BVPbkFwM",
-   "title": "2027 ИЗМЕНИТ ВСЁ! Шок сценарий от Saxo Bank. Что будет с Berkshire Hathaway?",
-   "posted_at": "2026-12-02T18:43:15.772Z",
-   "popularity": 31000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-49922e5e5b82.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:u6JnK8YlBns",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=u6JnK8YlBns",
-   "title": "Кризис в США в 2027–2028 годах? 6 сценариев и признаки, за которыми стоит следить",
-   "posted_at": "2026-12-01T18:43:17.589Z",
-   "popularity": 16000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-69b4e0ce76b4.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:fdKjo43ZbY0",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=fdKjo43ZbY0",
-   "title": "Как превратить 11 тысяч в МИЛЛИОН рублей?! / Секрет БЫСТРЫХ накоплений",
-   "posted_at": "2026-12-03T18:43:26.907Z",
-   "popularity": 21000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-abeaaf9f8749.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:cXs4Gy-7Ow8",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=cXs4Gy-7Ow8",
-   "title": "99% начинающих инвесторов совершают ЭТИ ошибки! / Разбор РЕАЛЬНОГО портфеля для 2027",
-   "posted_at": "2026-12-01T18:43:28.655Z",
-   "popularity": 15000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1df9a6ff5b47.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:vdmZMaDi8FE",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=vdmZMaDi8FE",
-   "title": "1 января 2027 вы проснетесь В ШОКЕ! Новые законы, которые изменят наши жизни!",
-   "posted_at": "2026-12-08T13:43:34.498Z",
-   "popularity": 33000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-5f46aad9ff0f.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:AMldL-m6I_M",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=AMldL-m6I_M",
-   "title": "Почему скидка 30% на квартиры это ловушка? Математически рассчитал реальную доходность недвижимости",
-   "posted_at": "2026-12-05T18:43:36.311Z",
-   "popularity": 48000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-76f740cc46f7.jpg",
-   "first_seen": "2026-12-05T15:46:11.083Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:9efTLG2PalM",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=9efTLG2PalM",
-   "title": "Как зумеры обращаются с деньгами? Сырки, К&Б, штрафы и 100к растворилась",
-   "posted_at": "2026-12-02T18:43:38.167Z",
-   "popularity": 45000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-97056ae1fb55.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:556e7d5nj2c",
-   "platform": "youtube",
-   "source": "@NataliCash",
-   "person": "natalicash",
-   "url": "https://www.youtube.com/watch?v=556e7d5nj2c",
-   "title": "#239 первое распределение декабря 25000р / траш от мужа",
-   "posted_at": "2026-12-06T18:43:47.753Z",
-   "popularity": 1400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-cacc82c32c5b.jpg",
-   "first_seen": "2026-12-06T15:47:59.966Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:yA6iXhCzmjY",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=yA6iXhCzmjY",
-   "title": "Почему инвесторов не отпугнуло падение Мосбиржи? | Деньги 24",
-   "posted_at": "2026-12-08T18:24:59.032Z",
-   "popularity": 28,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-ed289ef9c129.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:rv06is1RmLw",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=rv06is1RmLw",
-   "title": "Кино, мода или видеоигры — где в Москве быстрее растёт выручка? | Деньги 24",
-   "posted_at": "2026-12-08T07:44:00.764Z",
-   "popularity": 303,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-fb14f379c30a.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:hQPf3HRBzVA",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=hQPf3HRBzVA",
-   "title": "Бюджет в минусе. Зачем Минфин покупает валюту и золото? | Деньги 24",
-   "posted_at": "2026-12-08T07:44:02.875Z",
-   "popularity": 534,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-8a4e596bab22.jpg",
-   "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:1aV4OqslFRM",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=1aV4OqslFRM",
-   "title": "В России разработают правила для ИИ-агентов в торговле | Деньги 24",
-   "posted_at": "2026-12-07T18:44:05.180Z",
-   "popularity": 470,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-48da66a8a580.jpg",
-   "first_seen": "2026-12-07T19:53:06.321Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:fk3UBcl8KnY",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=fk3UBcl8KnY",
-   "title": "Разговоры о важном | Дайджест",
-   "posted_at": "2026-12-04T18:44:07.382Z",
-   "popularity": 8000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e2bde5b95519.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:mqMDSqzyjpE",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=mqMDSqzyjpE",
-   "title": "Управляющий, блогер или ИИ — кого слушают инвесторы? | Деньги 24",
-   "posted_at": "2026-12-04T18:44:09.197Z",
-   "popularity": 580,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-50ae69704ae9.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:cdLaMJoWMDs",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=cdLaMJoWMDs",
-   "title": "Подписочные сервисы | Финансовая грамотность",
-   "posted_at": "2026-12-03T18:44:11.625Z",
-   "popularity": 1000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-5e5003d5f944.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:wd3i-LV7Pns",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=wd3i-LV7Pns",
-   "title": "Банк предлагает полис НСЖ вместо вклада. Что проверить до подписи? | Деньги 24",
-   "posted_at": "2026-12-03T18:44:13.642Z",
-   "popularity": 1500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-c2f680cb76ee.jpg",
-   "first_seen": "2026-12-04T15:00:57.488Z",
-   "picked": false
   },
   {
    "id": "youtube:lR0jnEHinug",
@@ -831,52 +854,6 @@
    "media": "data/media/youtube-df6735af5329.jpg",
    "first_seen": "2026-11-30T19:28:52.456Z",
    "picked": true
-  },
-  {
-   "id": "youtube:meSo1SxdKLA",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=meSo1SxdKLA",
-   "title": "Как меняется рынок пунктов выдачи заказов? | Деньги 24",
-   "posted_at": "2026-12-01T19:52:58.948Z",
-   "popularity": 3500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-7352c64cf53f.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:-p1LVzGcnLI",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=-p1LVzGcnLI",
-   "title": "Сохранят ли самозанятым ставки 4% и 6% после эксперимента? | Деньги 24",
-   "posted_at": "2026-12-01T19:53:00.916Z",
-   "popularity": 898,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-5165f7444bb7.jpg",
-   "first_seen": "2026-12-03T07:45:22.483Z",
-   "picked": false
   },
   {
    "id": "youtube:FTPYUBTt8Jg",
