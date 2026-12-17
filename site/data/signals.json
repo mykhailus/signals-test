@@ -1,15 +1,20 @@
 {
- "generated_at": "2026-12-16T17:24:18.439Z",
+ "generated_at": "2026-12-17T13:24:33.073Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
-  "youtube:HysEop5n7KM",
   "youtube:plmYoYMsRzQ",
   "youtube:lAXuhZIrT2A",
-  "youtube:LFki6CSnYf0"
+  "tiktok:7719176838634884358",
+  "youtube:qQCqgYlMyvw"
  ],
  "formats": {
-  "shapes": [],
+  "shapes": [
+   {
+    "name": "вертикальный 9:16",
+    "count": 1
+   }
+  ],
   "of": 4
  },
  "source_report": [
@@ -27,8 +32,9 @@
   },
   {
    "source": "tiktok/kokorevinvest",
-   "ok": false,
-   "error": "embed HTTP 429"
+   "ok": true,
+   "scanned": 10,
+   "fresh": 2
   },
   {
    "source": "youtube/T_J_youtube",
@@ -46,7 +52,7 @@
    "source": "youtube/InvestFutureRu",
    "ok": true,
    "scanned": 30,
-   "fresh": 6
+   "fresh": 5
   },
   {
    "source": "youtube/olgasabitova",
@@ -88,37 +94,14 @@
  "summary": "",
  "signals": [
   {
-   "id": "youtube:HysEop5n7KM",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=HysEop5n7KM",
-   "title": "Работодатели молятся, чтобы ты не знал этого! Как уйти с работы и жить на проценты?",
-   "posted_at": "2026-12-11T17:23:37.510Z",
-   "popularity": 119000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e301c1622e4c.jpg",
-   "first_seen": "2026-12-11T23:43:16.281Z",
-   "picked": true
-  },
-  {
    "id": "youtube:plmYoYMsRzQ",
    "platform": "youtube",
    "source": "@InvestFutureRu",
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=plmYoYMsRzQ",
    "title": "НАЛОГИ, ВКЛАДЫ, УТИЛЬСБОР и МРОТ: новые законы января 2027",
-   "posted_at": "2026-12-15T17:23:11.657Z",
-   "popularity": 104000,
+   "posted_at": "2026-12-15T13:23:27.417Z",
+   "popularity": 125000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -140,8 +123,8 @@
    "person": "t_j_youtube",
    "url": "https://www.youtube.com/watch?v=lAXuhZIrT2A",
    "title": "Сколько на самом деле стоит вырастить ребенка? Расходы, декрет и потерянная зарплата",
-   "posted_at": "2026-12-14T17:22:57.710Z",
-   "popularity": 77000,
+   "posted_at": "2026-12-14T13:23:12.057Z",
+   "popularity": 82000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -157,14 +140,38 @@
    "picked": true
   },
   {
-   "id": "youtube:LFki6CSnYf0",
+   "id": "tiktok:7719176838634884358",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7719176838634884358",
+   "title": "ЦБ будет сливать налоговой ваши данные! ⚡️Все о финансах уже на моем канале! Подписывайтесь по ссылке в гапке пррфиля! #финансы #налоги #ЦБ #налоговая #переводы #деньги #финансоваяГрамотность #новости",
+   "posted_at": "2026-12-14T15:08:31.000Z",
+   "popularity": 1009,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-4eedc923ca87.jpg",
+   "first_seen": "2026-12-15T02:05:38.577Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:qQCqgYlMyvw",
    "platform": "youtube",
    "source": "@Dengi24",
    "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=LFki6CSnYf0",
-   "title": "Почему в Москве есть вакансии, но не хватает работников? | Деньги 24",
-   "posted_at": "2026-12-15T18:24:00.567Z",
-   "popularity": 3300,
+   "url": "https://www.youtube.com/watch?v=qQCqgYlMyvw",
+   "title": "Приток на вклады упал на 44%: куда идут деньги россиян? | Деньги 24",
+   "posted_at": "2026-12-16T16:24:15.454Z",
+   "popularity": 2900,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -175,8 +182,32 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-ec37027a5c58.jpg",
-   "first_seen": "2026-12-16T02:30:19.729Z",
+   "media": "data/media/youtube-e8afa598ec00.jpg",
+   "first_seen": "2026-12-16T17:24:18.439Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7718093147175259444",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7718093147175259444",
+   "title": "Как зарабатывать больше благодаря Reels?  ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Как привлекать клиентов через социаль",
+   "posted_at": "2026-12-11T17:03:15.000Z",
+   "popularity": 785,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-2662bd8775d1.jpg",
+   "first_seen": "2026-12-11T23:43:16.281Z",
    "picked": true
   },
   {
@@ -186,8 +217,8 @@
    "person": "rationalanswer",
    "url": "https://www.youtube.com/watch?v=2lwO7Y7CW8Q",
    "title": "Nvidia-скандал не утихает / Разговоры Дарио Амодея с лошадью / Новая GPT-6.3 Astra",
-   "posted_at": "2026-12-14T17:23:03.671Z",
-   "popularity": 30000,
+   "posted_at": "2026-12-14T13:23:17.647Z",
+   "popularity": 31000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -209,8 +240,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=Xpydw83A8ik",
    "title": "Банки больше не дают кредиты? Кто ставит на обвал российского рынка. Доходность ОФЗ в декабре",
-   "posted_at": "2026-12-16T04:23:09.890Z",
-   "popularity": 64000,
+   "posted_at": "2026-12-16T13:23:25.650Z",
+   "popularity": 89000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -232,8 +263,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=F1dEaoP-xC0",
    "title": "ФИНАНСОВЫЙ ЧЕК-ЛИСТ на декабрь: не оставляйте деньги в 2026 году",
-   "posted_at": "2026-12-12T17:23:13.582Z",
-   "popularity": 27000,
+   "posted_at": "2026-12-12T13:23:29.114Z",
+   "popularity": 28000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -255,7 +286,7 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=Eto5qFoh1kk",
    "title": "ЦБ может повысить ставку в декабре? Что происходит с инфляцией, ставка ФРС США",
-   "posted_at": "2026-12-11T17:23:15.398Z",
+   "posted_at": "2026-12-11T13:23:30.777Z",
    "popularity": 44000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -278,7 +309,7 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=gZGX5L_gLaA",
    "title": "Кто зарабатывает на развороте России на Восток? Партнерство с Китаем и Азией",
-   "posted_at": "2026-12-10T17:23:17.178Z",
+   "posted_at": "2026-12-11T13:23:32.406Z",
    "popularity": 11000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -295,37 +326,14 @@
    "picked": false
   },
   {
-   "id": "youtube:Vf0i5XTkELA",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=Vf0i5XTkELA",
-   "title": "Банк заблокирует карту из-за нового номера телефона? Правила ЦБ в 2027 году",
-   "posted_at": "2026-12-09T17:23:18.857Z",
-   "popularity": 27000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-32654e97feed.jpg",
-   "first_seen": "2026-12-09T21:22:53.325Z",
-   "picked": false
-  },
-  {
    "id": "youtube:0RZ4g-8DX7k",
    "platform": "youtube",
    "source": "@olgasabitova",
    "person": "ольга сабитова",
    "url": "https://www.youtube.com/watch?v=0RZ4g-8DX7k",
    "title": "До полного БЕЗУМИЯ осталось 15 дней! / НОВЫЕ налоги с 2027 года, и ЧТО с этим делать?",
-   "posted_at": "2026-12-15T17:23:28.420Z",
-   "popularity": 16000,
+   "posted_at": "2026-12-16T13:23:41.327Z",
+   "popularity": 33000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -347,8 +355,8 @@
    "person": "ольга сабитова",
    "url": "https://www.youtube.com/watch?v=IC6UbRcB5kE",
    "title": "СРОЧНО сделай ЭТО до 31 декабря, чтобы не остаться БЕЗ ДЕНЕГ! / 8 ВАЖНЕЙШИХ финансовых дел на 2027",
-   "posted_at": "2026-12-10T17:23:30.125Z",
-   "popularity": 33000,
+   "posted_at": "2026-12-11T13:23:43.100Z",
+   "popularity": 34000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -364,14 +372,37 @@
    "picked": true
   },
   {
+   "id": "youtube:HysEop5n7KM",
+   "platform": "youtube",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.youtube.com/watch?v=HysEop5n7KM",
+   "title": "Работодатели молятся, чтобы ты не знал этого! Как уйти с работы и жить на проценты?",
+   "posted_at": "2026-12-11T13:23:50.712Z",
+   "popularity": 125000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e301c1622e4c.jpg",
+   "first_seen": "2026-12-11T23:43:16.281Z",
+   "picked": true
+  },
+  {
    "id": "youtube:d9QlroLAC-w",
    "platform": "youtube",
    "source": "@NataliCash",
    "person": "natalicash",
    "url": "https://www.youtube.com/watch?v=d9QlroLAC-w",
    "title": "#240 второе распределение декабря / много трат ",
-   "posted_at": "2026-12-13T17:23:49.040Z",
-   "popularity": 804,
+   "posted_at": "2026-12-13T13:24:01.807Z",
+   "popularity": 836,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -387,14 +418,14 @@
    "picked": true
   },
   {
-   "id": "youtube:qQCqgYlMyvw",
+   "id": "youtube:d6sME1cCWiU",
    "platform": "youtube",
    "source": "@Dengi24",
    "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=qQCqgYlMyvw",
-   "title": "Приток на вклады упал на 44%: куда идут деньги россиян? | Деньги 24",
-   "posted_at": "2026-12-16T16:23:58.709Z",
-   "popularity": 159,
+   "url": "https://www.youtube.com/watch?v=d6sME1cCWiU",
+   "title": "Расходы россиян на покупку новых авто в ноябре снизились на 15% | Деньги 24",
+   "posted_at": "2026-12-17T12:54:11.968Z",
+   "popularity": 20,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -405,9 +436,55 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-e8afa598ec00.jpg",
-   "first_seen": "2026-12-16T17:24:18.439Z",
+   "media": "data/media/youtube-1ddb8552113e.jpg",
+   "first_seen": "2026-12-17T13:24:33.073Z",
    "picked": false
+  },
+  {
+   "id": "youtube:R8cKL8_UALg",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=R8cKL8_UALg",
+   "title": "Прошёл год после дела Долиной: какие риски у покупателей жилья? | Деньги 24",
+   "posted_at": "2026-12-16T18:24:13.723Z",
+   "popularity": 1800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5b1b6ef97215.jpg",
+   "first_seen": "2026-12-17T13:24:33.073Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:LFki6CSnYf0",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=LFki6CSnYf0",
+   "title": "Почему в Москве есть вакансии, но не хватает работников? | Деньги 24",
+   "posted_at": "2026-12-16T13:24:17.209Z",
+   "popularity": 4100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ec37027a5c58.jpg",
+   "first_seen": "2026-12-16T02:30:19.729Z",
+   "picked": true
   },
   {
    "id": "youtube:8FBNBk2U1-E",
@@ -416,8 +493,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=8FBNBk2U1-E",
    "title": "ФАС начнет штрафовать за размещение рекламы в Telegram и YouTube | Деньги 24",
-   "posted_at": "2026-12-15T17:24:02.433Z",
-   "popularity": 941,
+   "posted_at": "2026-12-15T13:24:19.073Z",
+   "popularity": 1000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -439,8 +516,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=lLaqQ4TW9lE",
    "title": "Какие поступления на карту могут показаться подозрительными? | Деньги 24",
-   "posted_at": "2026-12-15T17:24:04.310Z",
-   "popularity": 1200,
+   "posted_at": "2026-12-15T13:24:20.864Z",
+   "popularity": 1300,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -462,8 +539,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=68S58kZ2DIg",
    "title": "Что будет с вкладами и кредитами после заседания ЦБ 18 декабря? | Деньги 24",
-   "posted_at": "2026-12-14T17:24:06.264Z",
-   "popularity": 1100,
+   "posted_at": "2026-12-15T13:24:22.660Z",
+   "popularity": 1300,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -485,7 +562,7 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=y5MY1n8Yp00",
    "title": "БАНКСТЕРЫ, ЗАСТРОЙЩИКИ, ЦБ | Дайджест",
-   "posted_at": "2026-12-11T17:24:08.052Z",
+   "posted_at": "2026-12-12T13:24:24.521Z",
    "popularity": 16000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -508,8 +585,8 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=CPNlJXtDALg",
    "title": "Аренда в Москве подешевела впервые за 6 лет | Деньги 24",
-   "posted_at": "2026-12-11T17:24:09.912Z",
-   "popularity": 1400,
+   "posted_at": "2026-12-11T13:24:26.500Z",
+   "popularity": 1500,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -531,7 +608,7 @@
    "person": "dengi24",
    "url": "https://www.youtube.com/watch?v=McD34YaKZwQ",
    "title": "Банки повышают ставки, застройщики дают скидки. В чём подвох? | Деньги 24",
-   "posted_at": "2026-12-11T17:24:11.670Z",
+   "posted_at": "2026-12-11T13:24:29.723Z",
    "popularity": 1500,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -614,54 +691,6 @@
    },
    "media": "data/media/youtube-9dd131081443.jpg",
    "first_seen": "2026-12-08T18:44:20.696Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7719176838634884358",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7719176838634884358",
-   "title": "ЦБ будет сливать налоговой ваши данные! ⚡️Все о финансах уже на моем канале! Подписывайтесь по ссылке в гапке пррфиля! #финансы #налоги #ЦБ #налоговая #переводы #деньги #финансоваяГрамотность #новости",
-   "posted_at": "2026-12-14T15:08:31.000Z",
-   "popularity": 774,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-4eedc923ca87.jpg",
-   "first_seen": "2026-12-15T02:05:38.577Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7718093147175259444",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7718093147175259444",
-   "title": "Как зарабатывать больше благодаря Reels?  ⚡️Больше об инвестициях у меня в Телеграм, ссылка в шапке профиля. Подписывайтесь! Здравствуйте! С вами Дмитрий Кокорев. Как привлекать клиентов через социаль",
-   "posted_at": "2026-12-11T17:03:15.000Z",
-   "popularity": 771,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-2662bd8775d1.jpg",
-   "first_seen": "2026-12-11T23:43:16.281Z",
    "picked": true
   },
   {
