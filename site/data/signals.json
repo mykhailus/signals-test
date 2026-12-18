@@ -1,20 +1,15 @@
 {
- "generated_at": "2026-12-17T13:24:33.073Z",
+ "generated_at": "2026-12-18T12:59:07.223Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
   "youtube:plmYoYMsRzQ",
+  "youtube:HysEop5n7KM",
   "youtube:lAXuhZIrT2A",
-  "tiktok:7719176838634884358",
-  "youtube:qQCqgYlMyvw"
+  "youtube:kMcdQu7lkSs"
  ],
  "formats": {
-  "shapes": [
-   {
-    "name": "вертикальный 9:16",
-    "count": 1
-   }
-  ],
+  "shapes": [],
   "of": 4
  },
  "source_report": [
@@ -32,9 +27,8 @@
   },
   {
    "source": "tiktok/kokorevinvest",
-   "ok": true,
-   "scanned": 10,
-   "fresh": 2
+   "ok": false,
+   "error": "embed HTTP 500"
   },
   {
    "source": "youtube/T_J_youtube",
@@ -52,13 +46,13 @@
    "source": "youtube/InvestFutureRu",
    "ok": true,
    "scanned": 30,
-   "fresh": 5
+   "fresh": 7
   },
   {
    "source": "youtube/olgasabitova",
    "ok": true,
    "scanned": 30,
-   "fresh": 2
+   "fresh": 3
   },
   {
    "source": "youtube/kokorevinvest",
@@ -100,8 +94,8 @@
    "person": "investfuture",
    "url": "https://www.youtube.com/watch?v=plmYoYMsRzQ",
    "title": "НАЛОГИ, ВКЛАДЫ, УТИЛЬСБОР и МРОТ: новые законы января 2027",
-   "posted_at": "2026-12-15T13:23:27.417Z",
-   "popularity": 125000,
+   "posted_at": "2026-12-15T12:58:07.536Z",
+   "popularity": 134000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -117,14 +111,37 @@
    "picked": true
   },
   {
+   "id": "youtube:HysEop5n7KM",
+   "platform": "youtube",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.youtube.com/watch?v=HysEop5n7KM",
+   "title": "Работодатели молятся, чтобы ты не знал этого! Как уйти с работы и жить на проценты?",
+   "posted_at": "2026-12-12T12:58:27.795Z",
+   "popularity": 131000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e301c1622e4c.jpg",
+   "first_seen": "2026-12-11T23:43:16.281Z",
+   "picked": true
+  },
+  {
    "id": "youtube:lAXuhZIrT2A",
    "platform": "youtube",
    "source": "@T_J_youtube",
    "person": "t_j_youtube",
    "url": "https://www.youtube.com/watch?v=lAXuhZIrT2A",
    "title": "Сколько на самом деле стоит вырастить ребенка? Расходы, декрет и потерянная зарплата",
-   "posted_at": "2026-12-14T13:23:12.057Z",
-   "popularity": 82000,
+   "posted_at": "2026-12-14T12:57:50.561Z",
+   "popularity": 85000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -137,6 +154,489 @@
    },
    "media": "data/media/youtube-589f14bd54e8.jpg",
    "first_seen": "2026-12-15T02:05:38.577Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:kMcdQu7lkSs",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=kMcdQu7lkSs",
+   "title": "1 января 2027 вы ахнете! Вы вообще видели НОВЫЕ ЗАКОНЫ?",
+   "posted_at": "2026-12-17T14:58:18.368Z",
+   "popularity": 9100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1d7c8030609a.jpg",
+   "first_seen": "2026-12-18T12:59:07.223Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:2lwO7Y7CW8Q",
+   "platform": "youtube",
+   "source": "@RationalAnswer",
+   "person": "rationalanswer",
+   "url": "https://www.youtube.com/watch?v=2lwO7Y7CW8Q",
+   "title": "Nvidia-скандал не утихает / Разговоры Дарио Амодея с лошадью / Новая GPT-6.3 Astra",
+   "posted_at": "2026-12-14T12:57:56.352Z",
+   "popularity": 32000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-59b102cae212.jpg",
+   "first_seen": "2026-12-15T02:05:38.577Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:gX61z2-EKuk",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=gX61z2-EKuk",
+   "title": "Новый налог для физлиц в России: кто заплатит 5% со своих доходов?",
+   "posted_at": "2026-12-18T04:58:02.368Z",
+   "popularity": 29000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-3cbcb567b2f2.jpg",
+   "first_seen": "2026-12-18T12:59:07.223Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:dVY9nO-SCjk",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=dVY9nO-SCjk",
+   "title": "Облигации 2027: снова обещают 30%, но уже ждут волну дефолтов?",
+   "posted_at": "2026-12-17T15:58:04.017Z",
+   "popularity": 15000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1cdcdef650a5.jpg",
+   "first_seen": "2026-12-18T12:59:07.223Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:Xpydw83A8ik",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=Xpydw83A8ik",
+   "title": "Банки больше не дают кредиты? Кто ставит на обвал российского рынка. Доходность ОФЗ в декабре",
+   "posted_at": "2026-12-16T12:58:05.760Z",
+   "popularity": 97000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-3f5d050c744a.jpg",
+   "first_seen": "2026-12-16T17:24:18.439Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:F1dEaoP-xC0",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=F1dEaoP-xC0",
+   "title": "ФИНАНСОВЫЙ ЧЕК-ЛИСТ на декабрь: не оставляйте деньги в 2026 году",
+   "posted_at": "2026-12-12T12:58:09.263Z",
+   "popularity": 28000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-9d569c701496.jpg",
+   "first_seen": "2026-12-12T22:27:02.477Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:Eto5qFoh1kk",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=Eto5qFoh1kk",
+   "title": "ЦБ может повысить ставку в декабре? Что происходит с инфляцией, ставка ФРС США",
+   "posted_at": "2026-12-11T12:58:10.973Z",
+   "popularity": 44000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e41f64fcfdef.jpg",
+   "first_seen": "2026-12-11T23:43:16.281Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:gZGX5L_gLaA",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=gZGX5L_gLaA",
+   "title": "Кто зарабатывает на развороте России на Восток? Партнерство с Китаем и Азией",
+   "posted_at": "2026-12-11T12:58:12.725Z",
+   "popularity": 12000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-35f6ce31e5ce.jpg",
+   "first_seen": "2026-12-10T23:02:48.766Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:0RZ4g-8DX7k",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=0RZ4g-8DX7k",
+   "title": "До полного БЕЗУМИЯ осталось 15 дней! / НОВЫЕ налоги с 2027 года, и ЧТО с этим делать?",
+   "posted_at": "2026-12-16T12:58:20.250Z",
+   "popularity": 47000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-a0d2f318e83e.jpg",
+   "first_seen": "2026-12-16T02:30:19.729Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:IC6UbRcB5kE",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=IC6UbRcB5kE",
+   "title": "СРОЧНО сделай ЭТО до 31 декабря, чтобы не остаться БЕЗ ДЕНЕГ! / 8 ВАЖНЕЙШИХ финансовых дел на 2027",
+   "posted_at": "2026-12-11T12:58:22.022Z",
+   "popularity": 34000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-81999a3b5c2f.jpg",
+   "first_seen": "2026-12-10T23:02:48.766Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:d9QlroLAC-w",
+   "platform": "youtube",
+   "source": "@NataliCash",
+   "person": "natalicash",
+   "url": "https://www.youtube.com/watch?v=d9QlroLAC-w",
+   "title": "#240 второе распределение декабря / много трат ",
+   "posted_at": "2026-12-13T12:58:37.763Z",
+   "popularity": 860,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-744bc0fef432.jpg",
+   "first_seen": "2026-12-13T21:54:49.361Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:YQZ_jtv1DrM",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=YQZ_jtv1DrM",
+   "title": "Зачем хотят маркировать товары из зарубежных интернет-магазинов? | Деньги 24",
+   "posted_at": "2026-12-18T12:14:47.272Z",
+   "popularity": 47,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-655996283fa3.jpg",
+   "first_seen": "2026-12-18T12:59:07.223Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:BXpg0VXW0lk",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=BXpg0VXW0lk",
+   "title": "ЦБ займется учетом финансовых блогеров | Деньги 24",
+   "posted_at": "2026-12-17T19:58:48.991Z",
+   "popularity": 515,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1c737a967039.jpg",
+   "first_seen": "2026-12-18T12:59:07.223Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:d6sME1cCWiU",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=d6sME1cCWiU",
+   "title": "Расходы россиян на покупку новых авто в ноябре снизились на 15% | Деньги 24",
+   "posted_at": "2026-12-17T12:58:50.811Z",
+   "popularity": 647,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1ddb8552113e.jpg",
+   "first_seen": "2026-12-17T13:24:33.073Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:R8cKL8_UALg",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=R8cKL8_UALg",
+   "title": "Прошёл год после дела Долиной: какие риски у покупателей жилья? | Деньги 24",
+   "posted_at": "2026-12-17T12:58:52.890Z",
+   "popularity": 2300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5b1b6ef97215.jpg",
+   "first_seen": "2026-12-17T13:24:33.073Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:qQCqgYlMyvw",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=qQCqgYlMyvw",
+   "title": "Приток на вклады упал на 44%: куда идут деньги россиян? | Деньги 24",
+   "posted_at": "2026-12-17T12:58:54.848Z",
+   "popularity": 4400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e8afa598ec00.jpg",
+   "first_seen": "2026-12-16T17:24:18.439Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:LFki6CSnYf0",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=LFki6CSnYf0",
+   "title": "Почему в Москве есть вакансии, но не хватает работников? | Деньги 24",
+   "posted_at": "2026-12-16T12:58:56.693Z",
+   "popularity": 6800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ec37027a5c58.jpg",
+   "first_seen": "2026-12-16T02:30:19.729Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:8FBNBk2U1-E",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=8FBNBk2U1-E",
+   "title": "ФАС начнет штрафовать за размещение рекламы в Telegram и YouTube | Деньги 24",
+   "posted_at": "2026-12-15T12:58:58.671Z",
+   "popularity": 1200,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4b1f8035bdfc.jpg",
+   "first_seen": "2026-12-16T02:30:19.729Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:lLaqQ4TW9lE",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=lLaqQ4TW9lE",
+   "title": "Какие поступления на карту могут показаться подозрительными? | Деньги 24",
+   "posted_at": "2026-12-15T12:59:00.423Z",
+   "popularity": 1500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-b017e752eb31.jpg",
+   "first_seen": "2026-12-15T02:05:38.577Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:68S58kZ2DIg",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=68S58kZ2DIg",
+   "title": "Что будет с вкладами и кредитами после заседания ЦБ 18 декабря? | Деньги 24",
+   "posted_at": "2026-12-15T12:59:02.117Z",
+   "popularity": 1400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1081abe8ca5a.jpg",
+   "first_seen": "2026-12-15T02:05:38.577Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:y5MY1n8Yp00",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=y5MY1n8Yp00",
+   "title": "БАНКСТЕРЫ, ЗАСТРОЙЩИКИ, ЦБ | Дайджест",
+   "posted_at": "2026-12-12T12:59:03.878Z",
+   "popularity": 16000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-652e5fdc9437.jpg",
+   "first_seen": "2026-12-11T23:43:16.281Z",
    "picked": true
   },
   {
@@ -164,29 +664,6 @@
    "picked": true
   },
   {
-   "id": "youtube:qQCqgYlMyvw",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=qQCqgYlMyvw",
-   "title": "Приток на вклады упал на 44%: куда идут деньги россиян? | Деньги 24",
-   "posted_at": "2026-12-16T16:24:15.454Z",
-   "popularity": 2900,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e8afa598ec00.jpg",
-   "first_seen": "2026-12-16T17:24:18.439Z",
-   "picked": true
-  },
-  {
    "id": "tiktok:7718093147175259444",
    "platform": "tiktok",
    "source": "@kokorevinvest",
@@ -207,374 +684,6 @@
     "name": "вертикальный 9:16"
    },
    "media": "data/media/tiktok-2662bd8775d1.jpg",
-   "first_seen": "2026-12-11T23:43:16.281Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:2lwO7Y7CW8Q",
-   "platform": "youtube",
-   "source": "@RationalAnswer",
-   "person": "rationalanswer",
-   "url": "https://www.youtube.com/watch?v=2lwO7Y7CW8Q",
-   "title": "Nvidia-скандал не утихает / Разговоры Дарио Амодея с лошадью / Новая GPT-6.3 Astra",
-   "posted_at": "2026-12-14T13:23:17.647Z",
-   "popularity": 31000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-59b102cae212.jpg",
-   "first_seen": "2026-12-15T02:05:38.577Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:Xpydw83A8ik",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=Xpydw83A8ik",
-   "title": "Банки больше не дают кредиты? Кто ставит на обвал российского рынка. Доходность ОФЗ в декабре",
-   "posted_at": "2026-12-16T13:23:25.650Z",
-   "popularity": 89000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-3f5d050c744a.jpg",
-   "first_seen": "2026-12-16T17:24:18.439Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:F1dEaoP-xC0",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=F1dEaoP-xC0",
-   "title": "ФИНАНСОВЫЙ ЧЕК-ЛИСТ на декабрь: не оставляйте деньги в 2026 году",
-   "posted_at": "2026-12-12T13:23:29.114Z",
-   "popularity": 28000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-9d569c701496.jpg",
-   "first_seen": "2026-12-12T22:27:02.477Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:Eto5qFoh1kk",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=Eto5qFoh1kk",
-   "title": "ЦБ может повысить ставку в декабре? Что происходит с инфляцией, ставка ФРС США",
-   "posted_at": "2026-12-11T13:23:30.777Z",
-   "popularity": 44000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e41f64fcfdef.jpg",
-   "first_seen": "2026-12-11T23:43:16.281Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:gZGX5L_gLaA",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=gZGX5L_gLaA",
-   "title": "Кто зарабатывает на развороте России на Восток? Партнерство с Китаем и Азией",
-   "posted_at": "2026-12-11T13:23:32.406Z",
-   "popularity": 11000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-35f6ce31e5ce.jpg",
-   "first_seen": "2026-12-10T23:02:48.766Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:0RZ4g-8DX7k",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=0RZ4g-8DX7k",
-   "title": "До полного БЕЗУМИЯ осталось 15 дней! / НОВЫЕ налоги с 2027 года, и ЧТО с этим делать?",
-   "posted_at": "2026-12-16T13:23:41.327Z",
-   "popularity": 33000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-a0d2f318e83e.jpg",
-   "first_seen": "2026-12-16T02:30:19.729Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:IC6UbRcB5kE",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=IC6UbRcB5kE",
-   "title": "СРОЧНО сделай ЭТО до 31 декабря, чтобы не остаться БЕЗ ДЕНЕГ! / 8 ВАЖНЕЙШИХ финансовых дел на 2027",
-   "posted_at": "2026-12-11T13:23:43.100Z",
-   "popularity": 34000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-81999a3b5c2f.jpg",
-   "first_seen": "2026-12-10T23:02:48.766Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:HysEop5n7KM",
-   "platform": "youtube",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.youtube.com/watch?v=HysEop5n7KM",
-   "title": "Работодатели молятся, чтобы ты не знал этого! Как уйти с работы и жить на проценты?",
-   "posted_at": "2026-12-11T13:23:50.712Z",
-   "popularity": 125000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e301c1622e4c.jpg",
-   "first_seen": "2026-12-11T23:43:16.281Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:d9QlroLAC-w",
-   "platform": "youtube",
-   "source": "@NataliCash",
-   "person": "natalicash",
-   "url": "https://www.youtube.com/watch?v=d9QlroLAC-w",
-   "title": "#240 второе распределение декабря / много трат ",
-   "posted_at": "2026-12-13T13:24:01.807Z",
-   "popularity": 836,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-744bc0fef432.jpg",
-   "first_seen": "2026-12-13T21:54:49.361Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:d6sME1cCWiU",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=d6sME1cCWiU",
-   "title": "Расходы россиян на покупку новых авто в ноябре снизились на 15% | Деньги 24",
-   "posted_at": "2026-12-17T12:54:11.968Z",
-   "popularity": 20,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1ddb8552113e.jpg",
-   "first_seen": "2026-12-17T13:24:33.073Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:R8cKL8_UALg",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=R8cKL8_UALg",
-   "title": "Прошёл год после дела Долиной: какие риски у покупателей жилья? | Деньги 24",
-   "posted_at": "2026-12-16T18:24:13.723Z",
-   "popularity": 1800,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-5b1b6ef97215.jpg",
-   "first_seen": "2026-12-17T13:24:33.073Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:LFki6CSnYf0",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=LFki6CSnYf0",
-   "title": "Почему в Москве есть вакансии, но не хватает работников? | Деньги 24",
-   "posted_at": "2026-12-16T13:24:17.209Z",
-   "popularity": 4100,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-ec37027a5c58.jpg",
-   "first_seen": "2026-12-16T02:30:19.729Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:8FBNBk2U1-E",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=8FBNBk2U1-E",
-   "title": "ФАС начнет штрафовать за размещение рекламы в Telegram и YouTube | Деньги 24",
-   "posted_at": "2026-12-15T13:24:19.073Z",
-   "popularity": 1000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4b1f8035bdfc.jpg",
-   "first_seen": "2026-12-16T02:30:19.729Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:lLaqQ4TW9lE",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=lLaqQ4TW9lE",
-   "title": "Какие поступления на карту могут показаться подозрительными? | Деньги 24",
-   "posted_at": "2026-12-15T13:24:20.864Z",
-   "popularity": 1300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-b017e752eb31.jpg",
-   "first_seen": "2026-12-15T02:05:38.577Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:68S58kZ2DIg",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=68S58kZ2DIg",
-   "title": "Что будет с вкладами и кредитами после заседания ЦБ 18 декабря? | Деньги 24",
-   "posted_at": "2026-12-15T13:24:22.660Z",
-   "popularity": 1300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1081abe8ca5a.jpg",
-   "first_seen": "2026-12-15T02:05:38.577Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:y5MY1n8Yp00",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=y5MY1n8Yp00",
-   "title": "БАНКСТЕРЫ, ЗАСТРОЙЩИКИ, ЦБ | Дайджест",
-   "posted_at": "2026-12-12T13:24:24.521Z",
-   "popularity": 16000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-652e5fdc9437.jpg",
    "first_seen": "2026-12-11T23:43:16.281Z",
    "picked": true
   },
@@ -622,52 +731,6 @@
    },
    "media": "data/media/youtube-cc139414eeb6.jpg",
    "first_seen": "2026-12-10T23:02:48.766Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:zBggVkLoMpQ",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=zBggVkLoMpQ",
-   "title": "Как вернуть часть денег, потраченных на праздники? | Деньги 24",
-   "posted_at": "2026-12-10T17:24:13.334Z",
-   "popularity": 445,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-fc5478dbfe39.jpg",
-   "first_seen": "2026-12-10T23:02:48.766Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:gZdwfM47HQ0",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=gZdwfM47HQ0",
-   "title": "Как отличить инвестиции от финансовой пирамиды? | Деньги 24",
-   "posted_at": "2026-12-10T17:24:15.114Z",
-   "popularity": 607,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0cd6a1a4e885.jpg",
-   "first_seen": "2026-12-09T21:22:53.325Z",
    "picked": false
   },
   {
