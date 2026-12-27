@@ -1,15 +1,22 @@
 {
- "generated_at": "2026-12-26T13:25:03.727Z",
+ "generated_at": "2026-12-27T13:35:10.318Z",
  "window_days": 7,
  "theme": "личные финансы",
  "digest": [
-  "youtube:MaI7wFrOKBA",
-  "youtube:dIZPpY759qc",
-  "youtube:4jdjLh8ZC6Q"
+  "youtube:5aYF2rLzgPs",
+  "youtube:4jdjLh8ZC6Q",
+  "youtube:vo0wurqFs84",
+  "tiktok:7722560501359725842",
+  "youtube:TdXmbhfOSR4"
  ],
  "formats": {
-  "shapes": [],
-  "of": 3
+  "shapes": [
+   {
+    "name": "вертикальный 9:16",
+    "count": 1
+   }
+  ],
+  "of": 5
  },
  "source_report": [
   {
@@ -26,8 +33,9 @@
   },
   {
    "source": "tiktok/kokorevinvest",
-   "ok": false,
-   "error": "embed HTTP 429"
+   "ok": true,
+   "scanned": 10,
+   "fresh": 1
   },
   {
    "source": "youtube/T_J_youtube",
@@ -57,7 +65,7 @@
    "source": "youtube/kokorevinvest",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "youtube/tihiedengi.channel",
@@ -69,7 +77,7 @@
    "source": "youtube/NataliCash",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 2
   },
   {
    "source": "youtube/Finley_Rus",
@@ -81,11 +89,334 @@
    "source": "youtube/Dengi24",
    "ok": true,
    "scanned": 30,
-   "fresh": 3
+   "fresh": 1
   }
  ],
  "summary": "",
  "signals": [
+  {
+   "id": "youtube:5aYF2rLzgPs",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=5aYF2rLzgPs",
+   "title": "Кризис в IT, маркетинге и медиа: что будет с работой в 2027 году?",
+   "posted_at": "2026-12-24T13:34:23.996Z",
+   "popularity": 82000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-60fc7cd70b00.jpg",
+   "first_seen": "2026-12-24T14:03:09.907Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:4jdjLh8ZC6Q",
+   "platform": "youtube",
+   "source": "@T_J_youtube",
+   "person": "t_j_youtube",
+   "url": "https://www.youtube.com/watch?v=4jdjLh8ZC6Q",
+   "title": "Куда пропадает твое время? Почему ты ничего не успеваешь",
+   "posted_at": "2026-12-21T13:34:07.288Z",
+   "popularity": 79000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ece549b62b62.jpg",
+   "first_seen": "2026-12-21T15:43:43.660Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:vo0wurqFs84",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=vo0wurqFs84",
+   "title": "Даже САМОМУ СЕБЕ?! / За какие переводы банки могут ЗАБЛОКИРОВАТЬ ваши деньги?",
+   "posted_at": "2026-12-25T13:34:35.479Z",
+   "popularity": 38000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-913a39e3a49e.jpg",
+   "first_seen": "2026-12-25T14:00:39.208Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7722560501359725842",
+   "platform": "tiktok",
+   "source": "@kokorevinvest",
+   "person": "дмитрий кокорев",
+   "url": "https://www.tiktok.com/@kokorevinvest/video/7722560501359725842",
+   "title": "Как в 2027 налоговая будет видеть ваши переводы? ⚡️Все об инвестициях уже в моемТелеграм! Подписывайтесь, ссылка в шапке профиля! Переводы между физическими лицами давно стали частью нашей повседневно",
+   "posted_at": "2026-12-23T17:58:52.000Z",
+   "popularity": 739,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 10600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-e4181d198535.jpg",
+   "first_seen": "2026-12-24T14:03:09.907Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:TdXmbhfOSR4",
+   "platform": "youtube",
+   "source": "@NataliCash",
+   "person": "natalicash",
+   "url": "https://www.youtube.com/watch?v=TdXmbhfOSR4",
+   "title": "#243 ПОСЛЕДНЕЕ РАСПРЕДЕЛЕНИЕ 2026 ГОДА 36500р / всех с наступающим Новым годом!",
+   "posted_at": "2026-12-27T09:34:52.444Z",
+   "popularity": 254,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1d3e825f4a3d.jpg",
+   "first_seen": "2026-12-27T13:35:10.318Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:5v5YWYKXI0k",
+   "platform": "youtube",
+   "source": "@RationalAnswer",
+   "person": "rationalanswer",
+   "url": "https://www.youtube.com/watch?v=5v5YWYKXI0k",
+   "title": "Интернет хотят испортить / Пузырь ИИ официально лопнул / Ставка ЦБ всё еще 14%",
+   "posted_at": "2026-12-22T13:34:12.965Z",
+   "popularity": 24000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-3900f7f199a2.jpg",
+   "first_seen": "2026-12-22T14:19:05.608Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:mBJWZhlxrGQ",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=mBJWZhlxrGQ",
+   "title": "Что будет с золотом, нефтью и металлами в 2027 году",
+   "posted_at": "2026-12-27T05:34:18.733Z",
+   "popularity": 11000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-0a8a0353e990.jpg",
+   "first_seen": "2026-12-27T13:35:10.318Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:XGrCNEDKNJk",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=XGrCNEDKNJk",
+   "title": "ГОТОВЬТЕСЬ ПЛАТИТЬ БОЛЬШЕ! Что подорожает в России в 2027 году?",
+   "posted_at": "2026-12-26T13:34:20.472Z",
+   "popularity": 55000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1eaf5049dac4.jpg",
+   "first_seen": "2026-12-26T13:25:03.727Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:F6JBCXXpsvI",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=F6JBCXXpsvI",
+   "title": "Банки смогут задерживать переводы на 6 часов: новые правила ЦБ с 2027 года",
+   "posted_at": "2026-12-25T13:34:22.249Z",
+   "popularity": 19000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-6d232e786b81.jpg",
+   "first_seen": "2026-12-25T14:00:39.208Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:cmcTnAcCqAY",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=cmcTnAcCqAY",
+   "title": "Пенсионные накопления переведут в ПДС? Спрос в России падает, долги «Самолёта» могут заморозить",
+   "posted_at": "2026-12-23T13:34:26.226Z",
+   "popularity": 29000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-69c9bf63741c.jpg",
+   "first_seen": "2026-12-24T14:03:09.907Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:rnpafXhA0Ec",
+   "platform": "youtube",
+   "source": "@InvestFutureRu",
+   "person": "investfuture",
+   "url": "https://www.youtube.com/watch?v=rnpafXhA0Ec",
+   "title": "НОВЫЕ ЗАКОНЫ 2027: налоги, переводы, ЖКХ и пенсии — что изменится в законах в 2027 году",
+   "posted_at": "2026-12-22T13:34:28.030Z",
+   "popularity": 54000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-0162da3418e9.jpg",
+   "first_seen": "2026-12-22T14:19:05.608Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:bR0KuEYcwTU",
+   "platform": "youtube",
+   "source": "@olgasabitova",
+   "person": "ольга сабитова",
+   "url": "https://www.youtube.com/watch?v=bR0KuEYcwTU",
+   "title": "Куда УТЕКАЮТ ваши деньги? / 3 способа взять расходы под контроль",
+   "posted_at": "2026-12-23T13:34:37.200Z",
+   "popularity": 7900,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1eb8aba24b6f.jpg",
+   "first_seen": "2026-12-23T14:00:10.330Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:Op2w85jQUg4",
+   "platform": "youtube",
+   "source": "@NataliCash",
+   "person": "natalicash",
+   "url": "https://www.youtube.com/watch?v=Op2w85jQUg4",
+   "title": "#242 третье распределение декабря 39750р/ снова грядут изменения 😁",
+   "posted_at": "2026-12-20T13:34:54.215Z",
+   "popularity": 1100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-b583632d8725.jpg",
+   "first_seen": "2026-12-20T12:34:52.105Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:yRiMB9nvs4I",
+   "platform": "youtube",
+   "source": "@Dengi24",
+   "person": "dengi24",
+   "url": "https://www.youtube.com/watch?v=yRiMB9nvs4I",
+   "title": "ЧЕРТОВА ДЮЖИНА СОБЫТИЙ, ТРЕНДОВ И ЯВЛЕНИЙ РОССИЙСКОЙ ЭКОНОМИКИ 2026 | Деньги 24",
+   "posted_at": "2026-12-25T13:35:03.531Z",
+   "popularity": 7900,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-79f133350d70.jpg",
+   "first_seen": "2026-12-24T14:03:09.907Z",
+   "picked": true
+  },
   {
    "id": "youtube:MaI7wFrOKBA",
    "platform": "youtube",
@@ -133,282 +464,6 @@
    "picked": true
   },
   {
-   "id": "youtube:4jdjLh8ZC6Q",
-   "platform": "youtube",
-   "source": "@T_J_youtube",
-   "person": "t_j_youtube",
-   "url": "https://www.youtube.com/watch?v=4jdjLh8ZC6Q",
-   "title": "Куда пропадает твое время? Почему ты ничего не успеваешь",
-   "posted_at": "2026-12-21T13:23:56.450Z",
-   "popularity": 78000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-ece549b62b62.jpg",
-   "first_seen": "2026-12-21T15:43:43.660Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:5v5YWYKXI0k",
-   "platform": "youtube",
-   "source": "@RationalAnswer",
-   "person": "rationalanswer",
-   "url": "https://www.youtube.com/watch?v=5v5YWYKXI0k",
-   "title": "Интернет хотят испортить / Пузырь ИИ официально лопнул / Ставка ЦБ всё еще 14%",
-   "posted_at": "2026-12-22T13:24:02.142Z",
-   "popularity": 24000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-3900f7f199a2.jpg",
-   "first_seen": "2026-12-22T14:19:05.608Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:XGrCNEDKNJk",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=XGrCNEDKNJk",
-   "title": "ГОТОВЬТЕСЬ ПЛАТИТЬ БОЛЬШЕ! Что подорожает в России в 2027 году?",
-   "posted_at": "2026-12-26T04:24:07.943Z",
-   "popularity": 29000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1eaf5049dac4.jpg",
-   "first_seen": "2026-12-26T13:25:03.727Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:F6JBCXXpsvI",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=F6JBCXXpsvI",
-   "title": "Банки смогут задерживать переводы на 6 часов: новые правила ЦБ с 2027 года",
-   "posted_at": "2026-12-25T13:24:09.720Z",
-   "popularity": 17000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-6d232e786b81.jpg",
-   "first_seen": "2026-12-25T14:00:39.208Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:5aYF2rLzgPs",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=5aYF2rLzgPs",
-   "title": "Кризис в IT, маркетинге и медиа: что будет с работой в 2027 году?",
-   "posted_at": "2026-12-24T13:24:11.401Z",
-   "popularity": 77000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-60fc7cd70b00.jpg",
-   "first_seen": "2026-12-24T14:03:09.907Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:cmcTnAcCqAY",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=cmcTnAcCqAY",
-   "title": "Пенсионные накопления переведут в ПДС? Спрос в России падает, долги «Самолёта» могут заморозить",
-   "posted_at": "2026-12-23T13:24:13.095Z",
-   "popularity": 29000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-69c9bf63741c.jpg",
-   "first_seen": "2026-12-24T14:03:09.907Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:rnpafXhA0Ec",
-   "platform": "youtube",
-   "source": "@InvestFutureRu",
-   "person": "investfuture",
-   "url": "https://www.youtube.com/watch?v=rnpafXhA0Ec",
-   "title": "НОВЫЕ ЗАКОНЫ 2027: налоги, переводы, ЖКХ и пенсии — что изменится в законах в 2027 году",
-   "posted_at": "2026-12-22T13:24:14.766Z",
-   "popularity": 52000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0162da3418e9.jpg",
-   "first_seen": "2026-12-22T14:19:05.608Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:vo0wurqFs84",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=vo0wurqFs84",
-   "title": "Даже САМОМУ СЕБЕ?! / За какие переводы банки могут ЗАБЛОКИРОВАТЬ ваши деньги?",
-   "posted_at": "2026-12-25T13:24:25.584Z",
-   "popularity": 30000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-913a39e3a49e.jpg",
-   "first_seen": "2026-12-25T14:00:39.208Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:bR0KuEYcwTU",
-   "platform": "youtube",
-   "source": "@olgasabitova",
-   "person": "ольга сабитова",
-   "url": "https://www.youtube.com/watch?v=bR0KuEYcwTU",
-   "title": "Куда УТЕКАЮТ ваши деньги? / 3 способа взять расходы под контроль",
-   "posted_at": "2026-12-23T13:24:27.314Z",
-   "popularity": 7700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1eb8aba24b6f.jpg",
-   "first_seen": "2026-12-23T14:00:10.330Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:Op2w85jQUg4",
-   "platform": "youtube",
-   "source": "@NataliCash",
-   "person": "natalicash",
-   "url": "https://www.youtube.com/watch?v=Op2w85jQUg4",
-   "title": "#242 третье распределение декабря 39750р/ снова грядут изменения 😁",
-   "posted_at": "2026-12-20T13:24:44.062Z",
-   "popularity": 1100,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-b583632d8725.jpg",
-   "first_seen": "2026-12-20T12:34:52.105Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:yRiMB9nvs4I",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=yRiMB9nvs4I",
-   "title": "ЧЕРТОВА ДЮЖИНА СОБЫТИЙ, ТРЕНДОВ И ЯВЛЕНИЙ РОССИЙСКОЙ ЭКОНОМИКИ 2026 | Деньги 24",
-   "posted_at": "2026-12-25T13:24:53.568Z",
-   "popularity": 7200,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-79f133350d70.jpg",
-   "first_seen": "2026-12-24T14:03:09.907Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:pGHsiEKESNM",
-   "platform": "youtube",
-   "source": "@Dengi24",
-   "person": "dengi24",
-   "url": "https://www.youtube.com/watch?v=pGHsiEKESNM",
-   "title": "ЦБ сохранил ключевую ставку на уровне 14%. Чего ждать в 2027 году? | Деньги 24",
-   "posted_at": "2026-12-19T13:24:55.261Z",
-   "popularity": 2900,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-407aad97d7d3.jpg",
-   "first_seen": "2026-12-19T12:28:32.399Z",
-   "picked": false
-  },
-  {
    "id": "youtube:Roya67T2Wwg",
    "platform": "youtube",
    "source": "@Dengi24",
@@ -452,30 +507,6 @@
    },
    "media": "data/media/youtube-1d7c8030609a.jpg",
    "first_seen": "2026-12-18T12:59:07.223Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7722560501359725842",
-   "platform": "tiktok",
-   "source": "@kokorevinvest",
-   "person": "дмитрий кокорев",
-   "url": "https://www.tiktok.com/@kokorevinvest/video/7722560501359725842",
-   "title": "Как в 2027 налоговая будет видеть ваши переводы? ⚡️Все об инвестициях уже в моемТелеграм! Подписывайтесь, ссылка в шапке профиля! Переводы между физическими лицами давно стали частью нашей повседневно",
-   "posted_at": "2026-12-23T17:58:52.000Z",
-   "popularity": 679,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 10600
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-e4181d198535.jpg",
-   "first_seen": "2026-12-24T14:03:09.907Z",
    "picked": true
   },
   {
